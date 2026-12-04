@@ -37,7 +37,7 @@ Requires **Python 3.10 or newer**. The window uses Tkinter, which is included wi
 
 **Windows (cmd):**
 ```
-git clone https://github.com/<your-username>/image-steganography-detector.git
+git clone https://github.com/0xmoud/image-steganography-detector.git
 cd image-steganography-detector
 py -m venv .venv
 .venv\Scripts\activate.bat
@@ -46,7 +46,7 @@ python -m pip install -r requirements.txt
 
 **Linux / macOS:**
 ```
-git clone https://github.com/<your-username>/image-steganography-detector.git
+git clone https://github.com/0xmoud/image-steganography-detector.git
 cd image-steganography-detector
 python3 -m venv .venv
 source .venv/bin/activate
