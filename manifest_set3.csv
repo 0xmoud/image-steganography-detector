@@ -1,0 +1,57 @@
+file,label,source_image,method,message_chars,channels,source
+images_set3/clean/hubble.png,clean,hubble,none,0,-,scikit-image sample photo (crop)
+images_set3/stego/hubble__seqR_100.png,stego,hubble,sequential-R,100,R,scikit-image sample photo (crop)
+images_set3/stego/hubble__seqR_500.png,stego,hubble,sequential-R,500,R,scikit-image sample photo (crop)
+images_set3/stego/hubble__seqR_1000.png,stego,hubble,sequential-R,1000,R,scikit-image sample photo (crop)
+images_set3/stego/hubble__randR_1000.png,stego,hubble,random-R,1000,R,scikit-image sample photo (crop)
+images_set3/stego/hubble__seqRGB_900.png,stego,hubble,sequential-RGB,900,RGB,scikit-image sample photo (crop)
+images_set3/stego/hubble__seqG_500.png,stego,hubble,sequential-G,500,G,scikit-image sample photo (crop)
+images_set3/clean/motorcycle.png,clean,motorcycle,none,0,-,scikit-image sample photo (crop)
+images_set3/stego/motorcycle__seqR_100.png,stego,motorcycle,sequential-R,100,R,scikit-image sample photo (crop)
+images_set3/stego/motorcycle__seqR_500.png,stego,motorcycle,sequential-R,500,R,scikit-image sample photo (crop)
+images_set3/stego/motorcycle__seqR_1000.png,stego,motorcycle,sequential-R,1000,R,scikit-image sample photo (crop)
+images_set3/stego/motorcycle__randR_1000.png,stego,motorcycle,random-R,1000,R,scikit-image sample photo (crop)
+images_set3/stego/motorcycle__seqRGB_900.png,stego,motorcycle,sequential-RGB,900,RGB,scikit-image sample photo (crop)
+images_set3/stego/motorcycle__seqG_500.png,stego,motorcycle,sequential-G,500,G,scikit-image sample photo (crop)
+images_set3/clean/retina.png,clean,retina,none,0,-,scikit-image sample photo (crop)
+images_set3/stego/retina__seqR_100.png,stego,retina,sequential-R,100,R,scikit-image sample photo (crop)
+images_set3/stego/retina__seqR_500.png,stego,retina,sequential-R,500,R,scikit-image sample photo (crop)
+images_set3/stego/retina__seqR_1000.png,stego,retina,sequential-R,1000,R,scikit-image sample photo (crop)
+images_set3/stego/retina__randR_1000.png,stego,retina,random-R,1000,R,scikit-image sample photo (crop)
+images_set3/stego/retina__seqRGB_900.png,stego,retina,sequential-RGB,900,RGB,scikit-image sample photo (crop)
+images_set3/stego/retina__seqG_500.png,stego,retina,sequential-G,500,G,scikit-image sample photo (crop)
+images_set3/clean/clock.png,clean,clock,none,0,-,scikit-image sample photo (gray)
+images_set3/stego/clock__seqR_100.png,stego,clock,sequential-R,100,R,scikit-image sample photo (gray)
+images_set3/stego/clock__seqR_500.png,stego,clock,sequential-R,500,R,scikit-image sample photo (gray)
+images_set3/stego/clock__seqR_1000.png,stego,clock,sequential-R,1000,R,scikit-image sample photo (gray)
+images_set3/stego/clock__randR_1000.png,stego,clock,random-R,1000,R,scikit-image sample photo (gray)
+images_set3/stego/clock__seqRGB_900.png,stego,clock,sequential-RGB,900,RGB,scikit-image sample photo (gray)
+images_set3/stego/clock__seqG_500.png,stego,clock,sequential-G,500,G,scikit-image sample photo (gray)
+images_set3/clean/cell.png,clean,cell,none,0,-,scikit-image microscopy (gray)
+images_set3/stego/cell__seqR_100.png,stego,cell,sequential-R,100,R,scikit-image microscopy (gray)
+images_set3/stego/cell__seqR_500.png,stego,cell,sequential-R,500,R,scikit-image microscopy (gray)
+images_set3/stego/cell__seqR_1000.png,stego,cell,sequential-R,1000,R,scikit-image microscopy (gray)
+images_set3/stego/cell__randR_1000.png,stego,cell,random-R,1000,R,scikit-image microscopy (gray)
+images_set3/stego/cell__seqRGB_900.png,stego,cell,sequential-RGB,900,RGB,scikit-image microscopy (gray)
+images_set3/stego/cell__seqG_500.png,stego,cell,sequential-G,500,G,scikit-image microscopy (gray)
+images_set3/clean/colorwheel.png,clean,colorwheel,none,0,-,scikit-image synthetic graphic
+images_set3/stego/colorwheel__seqR_100.png,stego,colorwheel,sequential-R,100,R,scikit-image synthetic graphic
+images_set3/stego/colorwheel__seqR_500.png,stego,colorwheel,sequential-R,500,R,scikit-image synthetic graphic
+images_set3/stego/colorwheel__seqR_1000.png,stego,colorwheel,sequential-R,1000,R,scikit-image synthetic graphic
+images_set3/stego/colorwheel__randR_1000.png,stego,colorwheel,random-R,1000,R,scikit-image synthetic graphic
+images_set3/stego/colorwheel__seqRGB_900.png,stego,colorwheel,sequential-RGB,900,RGB,scikit-image synthetic graphic
+images_set3/stego/colorwheel__seqG_500.png,stego,colorwheel,sequential-G,500,G,scikit-image synthetic graphic
+images_set3/clean/skimage_logo.png,clean,skimage_logo,none,0,-,scikit-image synthetic graphic
+images_set3/stego/skimage_logo__seqR_100.png,stego,skimage_logo,sequential-R,100,R,scikit-image synthetic graphic
+images_set3/stego/skimage_logo__seqR_500.png,stego,skimage_logo,sequential-R,500,R,scikit-image synthetic graphic
+images_set3/stego/skimage_logo__seqR_1000.png,stego,skimage_logo,sequential-R,1000,R,scikit-image synthetic graphic
+images_set3/stego/skimage_logo__randR_1000.png,stego,skimage_logo,random-R,1000,R,scikit-image synthetic graphic
+images_set3/stego/skimage_logo__seqRGB_900.png,stego,skimage_logo,sequential-RGB,900,RGB,scikit-image synthetic graphic
+images_set3/stego/skimage_logo__seqG_500.png,stego,skimage_logo,sequential-G,500,G,scikit-image synthetic graphic
+images_set3/clean/checkerboard.png,clean,checkerboard,none,0,-,scikit-image synthetic graphic
+images_set3/stego/checkerboard__seqR_100.png,stego,checkerboard,sequential-R,100,R,scikit-image synthetic graphic
+images_set3/stego/checkerboard__seqR_500.png,stego,checkerboard,sequential-R,500,R,scikit-image synthetic graphic
+images_set3/stego/checkerboard__seqR_1000.png,stego,checkerboard,sequential-R,1000,R,scikit-image synthetic graphic
+images_set3/stego/checkerboard__randR_1000.png,stego,checkerboard,random-R,1000,R,scikit-image synthetic graphic
+images_set3/stego/checkerboard__seqRGB_900.png,stego,checkerboard,sequential-RGB,900,RGB,scikit-image synthetic graphic
+images_set3/stego/checkerboard__seqG_500.png,stego,checkerboard,sequential-G,500,G,scikit-image synthetic graphic

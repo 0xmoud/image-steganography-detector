@@ -1,0 +1,36 @@
+file,label,method,message_chars,verdict,score,outcome,lsb_ratio,pair_difference
+images/clean/astronaut.png,clean,none,0,Likely normal,0,correct,0.4485,0.1241
+images/stego/astronaut__seqR_60.png,stego,sequential-R,60,Likely normal,0,missed,0.4485,0.1241
+images/stego/astronaut__seqR_200.png,stego,sequential-R,200,Potentially suspicious,2,correct,0.4484,0.124
+images/stego/astronaut__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,4,correct,0.4477,0.1232
+images/stego/astronaut__randR_2000.png,stego,random-R,2000,Potentially suspicious,2,correct,0.4488,0.122
+images/clean/coffee.png,clean,none,0,Likely normal,1,correct,0.5008,0.0649
+images/stego/coffee__seqR_60.png,stego,sequential-R,60,Likely normal,1,missed,0.5008,0.0648
+images/stego/coffee__seqR_200.png,stego,sequential-R,200,Potentially suspicious,3,correct,0.5007,0.0647
+images/stego/coffee__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,5,correct,0.4999,0.0641
+images/stego/coffee__randR_2000.png,stego,random-R,2000,Likely normal,1,missed,0.4999,0.0635
+images/clean/chelsea_cat.png,clean,none,0,Likely normal,1,correct,0.5007,0.0266
+images/stego/chelsea_cat__seqR_60.png,stego,sequential-R,60,Likely normal,1,missed,0.5006,0.0265
+images/stego/chelsea_cat__seqR_200.png,stego,sequential-R,200,Potentially suspicious,3,correct,0.5005,0.0264
+images/stego/chelsea_cat__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,5,correct,0.499,0.0264
+images/stego/chelsea_cat__randR_2000.png,stego,random-R,2000,Potentially suspicious,3,correct,0.4989,0.0272
+images/clean/camera.png,clean,none,0,Likely normal,1,correct,0.4968,0.069
+images/stego/camera__seqR_60.png,stego,sequential-R,60,Potentially suspicious,3,correct,0.4968,0.0689
+images/stego/camera__seqR_200.png,stego,sequential-R,200,Potentially suspicious,3,correct,0.4967,0.0688
+images/stego/camera__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,5,correct,0.4958,0.0672
+images/stego/camera__randR_2000.png,stego,random-R,2000,Potentially suspicious,3,correct,0.4959,0.0678
+images/clean/page.png,clean,none,0,Likely normal,1,correct,0.5084,0.0882
+images/stego/page__seqR_60.png,stego,sequential-R,60,Likely normal,1,missed,0.5081,0.0879
+images/stego/page__seqR_200.png,stego,sequential-R,200,Potentially suspicious,3,correct,0.5078,0.087
+images/stego/page__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,5,correct,0.5041,0.0827
+images/stego/page__randR_2000.png,stego,random-R,2000,Potentially suspicious,3,correct,0.5047,0.0844
+images/clean/python_logo.png,clean,none,0,Likely normal,0,correct,0.8268,0.9216
+images/stego/python_logo__seqR_60.png,stego,sequential-R,60,Likely normal,0,missed,0.8265,0.921
+images/stego/python_logo__seqR_200.png,stego,sequential-R,200,Potentially suspicious,4,correct,0.8258,0.9195
+images/stego/python_logo__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,6,correct,0.8171,0.8995
+images/stego/python_logo__randR_2000.png,stego,random-R,2000,Potentially suspicious,2,correct,0.8169,0.901
+images/clean/noisy_gradient.png,clean,none,0,Potentially suspicious,3,false positive,0.4962,0.041
+images/stego/noisy_gradient__seqR_60.png,stego,sequential-R,60,Potentially suspicious,5,correct,0.4962,0.0411
+images/stego/noisy_gradient__seqR_200.png,stego,sequential-R,200,Potentially suspicious,5,correct,0.4959,0.0409
+images/stego/noisy_gradient__seqR_2000.png,stego,sequential-R,2000,Potentially suspicious,5,correct,0.4935,0.0457
+images/stego/noisy_gradient__randR_2000.png,stego,random-R,2000,Potentially suspicious,5,correct,0.4936,0.0412

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated output
+output/*
+!output/.gitkeep
+
+# Test images are rebuilt by build_test_set.py, build_heldout.py and build_set3.py.
+# Only two small demo images are kept in the repository.
+images/clean/*
+images/stego/*
+!images/clean/python_logo.png
+!images/stego/python_logo__seqR_200.png
+images_heldout/
+images_set3/
+
+# Downloaded or temporary files
+*.zip
+results_before_*.md
+
+# Editor / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

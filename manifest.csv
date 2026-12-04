@@ -1,0 +1,36 @@
+file,label,source_image,method,message_chars,channels,source
+images/clean/astronaut.png,clean,astronaut,none,0,-,scikit-image sample photo
+images/stego/astronaut__seqR_60.png,stego,astronaut,sequential-R,60,R,scikit-image sample photo
+images/stego/astronaut__seqR_200.png,stego,astronaut,sequential-R,200,R,scikit-image sample photo
+images/stego/astronaut__seqR_2000.png,stego,astronaut,sequential-R,2000,R,scikit-image sample photo
+images/stego/astronaut__randR_2000.png,stego,astronaut,random-R,2000,R,scikit-image sample photo
+images/clean/coffee.png,clean,coffee,none,0,-,scikit-image sample photo
+images/stego/coffee__seqR_60.png,stego,coffee,sequential-R,60,R,scikit-image sample photo
+images/stego/coffee__seqR_200.png,stego,coffee,sequential-R,200,R,scikit-image sample photo
+images/stego/coffee__seqR_2000.png,stego,coffee,sequential-R,2000,R,scikit-image sample photo
+images/stego/coffee__randR_2000.png,stego,coffee,random-R,2000,R,scikit-image sample photo
+images/clean/chelsea_cat.png,clean,chelsea_cat,none,0,-,scikit-image sample photo
+images/stego/chelsea_cat__seqR_60.png,stego,chelsea_cat,sequential-R,60,R,scikit-image sample photo
+images/stego/chelsea_cat__seqR_200.png,stego,chelsea_cat,sequential-R,200,R,scikit-image sample photo
+images/stego/chelsea_cat__seqR_2000.png,stego,chelsea_cat,sequential-R,2000,R,scikit-image sample photo
+images/stego/chelsea_cat__randR_2000.png,stego,chelsea_cat,random-R,2000,R,scikit-image sample photo
+images/clean/camera.png,clean,camera,none,0,-,scikit-image sample photo (gray)
+images/stego/camera__seqR_60.png,stego,camera,sequential-R,60,R,scikit-image sample photo (gray)
+images/stego/camera__seqR_200.png,stego,camera,sequential-R,200,R,scikit-image sample photo (gray)
+images/stego/camera__seqR_2000.png,stego,camera,sequential-R,2000,R,scikit-image sample photo (gray)
+images/stego/camera__randR_2000.png,stego,camera,random-R,2000,R,scikit-image sample photo (gray)
+images/clean/page.png,clean,page,none,0,-,scikit-image sample document (gray)
+images/stego/page__seqR_60.png,stego,page,sequential-R,60,R,scikit-image sample document (gray)
+images/stego/page__seqR_200.png,stego,page,sequential-R,200,R,scikit-image sample document (gray)
+images/stego/page__seqR_2000.png,stego,page,sequential-R,2000,R,scikit-image sample document (gray)
+images/stego/page__randR_2000.png,stego,page,random-R,2000,R,scikit-image sample document (gray)
+images/clean/python_logo.png,clean,python_logo,none,0,-,your own image
+images/stego/python_logo__seqR_60.png,stego,python_logo,sequential-R,60,R,your own image
+images/stego/python_logo__seqR_200.png,stego,python_logo,sequential-R,200,R,your own image
+images/stego/python_logo__seqR_2000.png,stego,python_logo,sequential-R,2000,R,your own image
+images/stego/python_logo__randR_2000.png,stego,python_logo,random-R,2000,R,your own image
+images/clean/noisy_gradient.png,clean,noisy_gradient,none,0,-,synthetic
+images/stego/noisy_gradient__seqR_60.png,stego,noisy_gradient,sequential-R,60,R,synthetic
+images/stego/noisy_gradient__seqR_200.png,stego,noisy_gradient,sequential-R,200,R,synthetic
+images/stego/noisy_gradient__seqR_2000.png,stego,noisy_gradient,sequential-R,2000,R,synthetic
+images/stego/noisy_gradient__randR_2000.png,stego,noisy_gradient,random-R,2000,R,synthetic

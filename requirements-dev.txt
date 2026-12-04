@@ -1,0 +1,3 @@
+-r requirements.txt
+# Only needed to rebuild the test sets (the sample photos come from scikit-image)
+scikit-image
