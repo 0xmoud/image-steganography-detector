@@ -147,4 +147,3 @@ image-steganography-detector/
 - **Value-pair idea:** related to the chi-square attack by A. Westfeld and A. Pfitzmann, "Attacks on Steganographic Systems", 1999.
 - **Libraries:** [Pillow](https://python-pillow.org/), [NumPy](https://numpy.org/), [Matplotlib](https://matplotlib.org/), Tkinter (standard library), and [scikit-image](https://scikit-image.org/) (only to rebuild the test sets; its sample photos keep their own licenses, see its documentation).
 - The Python logo is a trademark of the Python Software Foundation and is used here only as a test image.
-- Developed with the help of an AI assistant (Claude).
