@@ -25,3 +25,4 @@ results_before_*.md
 .idea/
 .DS_Store
 Thumbs.db
+results*.csv
